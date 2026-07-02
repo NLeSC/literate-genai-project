@@ -8,6 +8,8 @@ Both Knuth's and Ramsey's systems are no longer much in use. However, literate p
 
 With the increasing influence of GenAI[^1], the broad tendency is to store knowledge contexts into a collection of Markdown files for LLMs to work with. Again we see the use of Markdown as a universal container for human-readable knowledge. This alone could be incentive enough to drive further research into combining literate programming techniques with the use of GenAI. We can pose several questions.
 
+Where it was Knuth's original goal to make programmers explain to human beings what it is we want the computer to do, we can now use this technique to make computers explain to humans what it is what they want other, arguably more deterministic omputers to do.
+
 1. (guide) Is there a workflow in which the initial documentation acts as a prompt for an LLM to complete the literate code for us?
 2. (guide) Can we use literate programming techniques to force LLMs to explain their code in a human readable and reproducable way?
 3. (guide) Are LLMs able to deconstruct legacy source into literate code so we understand its function better?
