@@ -8,8 +8,8 @@ Both Knuth's and Ramsey's systems are no longer much in use. However, literate p
 
 With the increasing influence of GenAI[^1], the broad tendency is to store knowledge contexts into a collection of Markdown files for LLMs to work with. Again we see the use of Markdown as a universal container for human-readable knowledge. This alone could be incentive enough to drive further research into combining literate programming techniques with the use of GenAI. We can pose several questions.
 
-1. Is there a workflow in which the initial documentation acts as a prompt for an LLM to complete the literate code for us?
-2. Can we use literate programming techniques to force LLMs to explain their code in a human readable and reproducable way?
+1. (guide) Is there a workflow in which the initial documentation acts as a prompt for an LLM to complete the literate code for us?
+2. (guide) Can we use literate programming techniques to force LLMs to explain their code in a human readable and reproducable way?
 3. (guide) Are LLMs able to deconstruct legacy source into literate code so we understand its function better?
 4. (engineering) Can we integrate Entangled into an LLM harness, so that its literate response can be checked for correctness, possibly against type checking compilers and/or sets of unit tests?
 5. (strategy) Can literate programming increase the quality of generated PRs with regards to readability, correctness and accountability?
@@ -17,7 +17,7 @@ With the increasing influence of GenAI[^1], the broad tendency is to store knowl
 ## Project Plan
 
 - Available hours: 400-500 (by Elena's account)
-- Work with 4/5 engineers during October-December 2026. Unconfirmed: Johan (lead), Ole, Leon, Victor (has experience in GenAI use). Possible involvement of GenAI team: Faruk and Ou.
+- Work with 4/5 engineers during October-December 2026. Unconfirmed: Johan (lead), Ole, Leon, Victor (has experience in GenAI use). Possible involvement of GenAI team: Carlos, Faruk and Ou.
 
 1. Establish models to use. Victor (or someone with equivalent GenAI experience) teaches the team how to add a Markdown knowledge base to a prompt, either through its CLI or an agent enabled editor like Zed. Outcome: a Markdown file that users can attach to a prompt to teach the LLM literate programming. Such a text could also be attached to an `AGENTS.md` file for project incorporation.
 2. Establish a workflow where we demonstrate uses by prompting a problem statement. We could score outcomes on fraction of code vs. proze, code size versus a hand-crafted reference implementation, generic readability for review (jury score).
@@ -28,8 +28,9 @@ With the increasing influence of GenAI[^1], the broad tendency is to store knowl
 Project outcomes:
 
 - A markdown file for prompt injection and `AGENT.md` inclusion.
-- Blog posts.
+- Blog posts and entries into the eScience guide.
 - Depending on results: position paper in a journal on open science practices.
+- Improved stability of the Entangled tool.
 
 ## Entangled Fact sheet
 
