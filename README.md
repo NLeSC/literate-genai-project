@@ -47,6 +47,7 @@ Project outcomes:
 
 - [Entangled](https://entangled.github.io/)
 - [Open Knowledge Format](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/)
+- [Trustworthy Software Systems with AI](https://cra.org/ccc/wp-content/uploads/sites/2/2026/08/Beyond-Code-Engineering-Trustworthy-Software-Systems-with-AI-at-Scale.pdf)
 
 ## Footnotes
 
